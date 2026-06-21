@@ -1,0 +1,8 @@
+Flask
+requests
+pandas
+scikit-learn
+flask_sqlalchemy
+python-dotenv
+plotly
+numpy
